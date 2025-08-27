@@ -1,0 +1,98 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1d2b64, #f8cdda);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Chat Section */
+.chat__section {
+  width: 100%;
+  max-width: 420px;
+  height: 85vh;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Brand/Header */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: #fff;
+}
+
+.brand img {
+  border-radius: 50%;
+  background: #fff;
+  padding: 5px;
+}
+
+/* Messages area */
+.message__area {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #f4f6f9;
+}
+
+/* Message styles (for when you add messages later) */
+.message {
+  margin: 10px 0;
+  padding: 10px 14px;
+  border-radius: 12px;
+  max-width: 75%;
+  line-height: 1.4;
+  font-size: 14px;
+}
+
+.incoming {
+  background: #e1f5fe;
+  align-self: flex-start;
+}
+
+.outgoing {
+  background: #d1ffd7;
+  align-self: flex-end;
+}
+
+/* Input box */
+textarea {
+  width: 100%;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  border-top: 1px solid #ddd;
+  outline: none;
+  resize: none;
+  background: #fff;
+}
+
+textarea::placeholder {
+  color: #999;
+}
+
+/* Scrollbar customization */
+.message__area::-webkit-scrollbar {
+  width: 6px;
+}
+
+.message__area::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 10px;
+}
