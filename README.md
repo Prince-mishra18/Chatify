@@ -19,8 +19,4 @@ Technologies Used
 
 Frontend: HTML, CSS, JavaScript (or React.js if applicable)
 
-Backend: Node.js, Express.js (if backend is included)
-
-Database: Firebase / MongoDB / any other database used
-
 Real-Time Communication: Socket.io (if applicable)
